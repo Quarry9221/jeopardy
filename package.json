@@ -1,0 +1,54 @@
+{
+  "name": "jeopardy-game",
+  "productName": "jeopardy-game",
+  "version": "1.0.0",
+  "description": "My Electron application description",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "npm run build && electron .",
+    "dev": "webpack serve",
+    "build": "webpack",
+    "server": "node src/server.js",
+    "electron": "electron .",
+    "pack": "npm run build && electron-builder --win"
+  },
+  "keywords": [],
+  "author": {
+    "name": "Quarry9221",
+    "email": "52162840+Quarry9221@users.noreply.github.com"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@babel/preset-react": "^7.28.5",
+    "babel-loader": "^10.0.0",
+    "cors": "^2.8.5",
+    "css-loader": "^7.1.2",
+    "electron-is-dev": "^3.0.1",
+    "electron-squirrel-startup": "^1.0.1",
+    "express": "^5.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.102.1"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "^7.10.2",
+    "@electron-forge/maker-deb": "^7.10.2",
+    "@electron-forge/maker-rpm": "^7.10.2",
+    "@electron-forge/maker-squirrel": "^7.10.2",
+    "@electron-forge/maker-zip": "^7.10.2",
+    "@electron-forge/plugin-auto-unpack-natives": "^7.10.2",
+    "@electron-forge/plugin-fuses": "^7.10.2",
+    "@electron/fuses": "^1.8.0",
+    "concurrently": "^9.2.1",
+    "electron": "39.0.0",
+    "electron-builder": "^26.0.12",
+    "wait-on": "^9.0.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
+  }
+}
